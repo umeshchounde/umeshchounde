@@ -1,23 +1,30 @@
 # Umesh Chounde
 
-Senior Software Engineer with 9 years of experience building and operating large-scale data platforms, specializing in privacy compliance engineering and governed data access for AI systems.
+Software engineer specializing in **privacy engineering**, **data platform architecture**, and **AI governance**. 9+ years building and operating large-scale data systems with a focus on regulatory compliance and responsible data access.
 
-At Walmart Global Tech, I set technical direction for ingestion, reliability, and governance on the Sam's Club Common Data Platform, which processes trillions of records daily across 1,000+ tables for 2,000+ users. As tech lead for CCPA, VCDPA, and Washington's My Health My Data Act compliance, I aligned the Privacy Office, InfoSec, and Legal on a unified framework now adopted by every team on the platform. Along the way, I introduced pre-ingestion data classification that reduced manual review by ~85% and shortened compliance turnaround from days to hours.
+## What I work on
 
-Currently focused on runtime governance for LLM agents: a policy gateway that masks, filters, or denies agent-generated queries across PostgreSQL, BigQuery, and Cloud SQL, designed against the OWASP Top 10 for LLM Applications.
+- **Multi-jurisdiction privacy compliance** — building systems that enforce CCPA/CPRA, VCDPA, and Washington's My Health My Data Act (MHMDA) obligations at the record level, across shared data platforms
+- **Sensitive data classification** — automated detection and classification of PII and sensitive personal information in structured and unstructured data at scale
+- **AI data governance** — runtime policy enforcement for LLM-agent queries: masking, filtering, and access control designed against the OWASP Top 10 for LLM Applications
+- **Data platform engineering** — batch, streaming, and CDC ingestion; configuration-driven pipeline generation; cost optimization on cloud-native architectures
 
-## Specialties
+## Research interests
 
-- Data Platform Architecture: batch, streaming, and CDC ingestion; configuration-driven pipeline generation; Airflow orchestration
-- Privacy Engineering: sensitive-data classification, deletion, and opt-out propagation across BigQuery and Delta Lake
-- AI Data Governance: runtime policy enforcement, masking, and row-level filtering for LLM-agent queries
-- Cost and Performance: Spark optimization; database migration delivering ~$50K in annual savings
-- Reliability: 24×7 operations, Prometheus observability, automated alerting
-- Technology Stack: Python, Go, Java, SQL; Spark, Kafka, Airflow; GCP (BigQuery, Dataproc, Pub/Sub, Cloud SQL); Azure (Databricks, Delta Lake, ADLS Gen2, Event Hubs)
+- Privacy-enhancing technologies for US state privacy law compliance
+- Cross-jurisdictional data classification (content-based vs. use-based sensitivity)
+- Security and governance of LLM-agent data access
+- Open-source tooling for PII detection and data protection
 
-## Interests
+## Tech stack
 
-- Privacy-enhancing technologies
-- Security of LLM-agent data access
+Python, Go, Java, SQL · Spark, Kafka, Airflow · GCP (BigQuery, Dataproc, Pub/Sub, Cloud SQL) · Azure (Databricks, Delta Lake, ADLS Gen2, Event Hubs) · Prometheus, Grafana
 
-[LinkedIn](https://www.linkedin.com/in/umeshchounde/)
+## Open-source interests
+
+- [Presidio](https://github.com/data-privacy-stack/presidio) — PII detection and anonymization
+- [PyRIT](https://github.com/Azure/PyRIT) — AI red teaming toolkit
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/umeshchounde/)
